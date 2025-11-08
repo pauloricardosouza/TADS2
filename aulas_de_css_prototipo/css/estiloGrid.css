@@ -1,0 +1,20 @@
+.grid{
+    display: grid; /*Ativa o Grid Layout */
+    grid-template-columns: repeat(4, 1fr); /*Cria Exatamente 4 colunas */
+    gap: 20px; /*Espaçamento entre os cards*/
+    width: 100%; /*Ocupa toda a largura disponível */
+}
+
+.card{
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 10px;
+    transition: transform 0.2s;
+}
+
+.card:hover{
+    transform: scale(1.05); /*Aumenta levemente o card ao cursor posicionar sobre ele*/
+}

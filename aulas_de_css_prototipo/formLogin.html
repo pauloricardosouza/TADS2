@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acessar o Sistema</title>
+    <link href="css/estiloNavBar.css" rel="stylesheet">
+    <link href="css/estiloForm.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Div para o cabeçalho, que abrigará o logotipo e slogan do protótipo -->
+    <div class="divHeader">
+        <a href="index.html" title="Clique no logo para retornar à Página Inicial">
+            <img src="img/generico_logo.png" style="width: 150px;">
+        </a>
+        <h2>Protótipo do Sistema Genérico de Vendas</h2>
+    </div>
+
+    <!-- Barra de Navegação do Protótipo (NavBar) -->
+    <ul>
+        <li><a href="index.html" title="Retornar à Página Inicial">Página Inicial</a></li>
+        <li><a href="formProduto.html" title="Cadastrar um Produto">Cadastrar Produto</a></li>
+        <li><a href="visualizarCompras.html" title="Visualizar compras efetuadas">Visualizar Compras</a></li>
+        <li style="float:right; border-left: 1px solid white;"><a class="active" href="formLogin.html" title="Acessar o Sistema">Login</a></li>
+    </ul>
+
+    <!-- Div para o conteúdo, que abrigará os elementos da página do protótipo -->
+    <div class="divConteudo">
+        
+        <h2 style="text-align:center">Acessar o Sistema:</h2>
+        
+        <form action="#" method="POST" enctype="multipart/form-data">
+
+            <label for="emailUsuario">Email</label>
+            <input type="email" id="emailUsuario" name="emailUsuario" placeholder="Ex. usuario@email.com" required>
+
+            <label for="senhaUsuario">Senha</label>
+            <input type="password" id="senhaUsuario" name="senhaUsuario" minlength="6" maxlength="10" required>
+
+            <input type="submit" value="Login">
+
+        </form>
+
+        <p style="text-align:center">Ainda não possui cadastro? <a href="formUsuario.html">Clique aqui!</a></p>
+
+    </div>
+
+    <!-- Div para o rodapé -->
+    <div class="divFooter">
+        <p>Interfaces desenvolvidas para as aulas de Tecnologias Web do curso de TADS do IFPR Telêmaco Borba</p>
+    </div>
+</body>
+</html>

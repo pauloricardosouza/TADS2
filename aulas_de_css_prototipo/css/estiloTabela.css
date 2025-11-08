@@ -1,0 +1,22 @@
+/* Estilo da tabela do site w3school */
+table{
+    border-collapse: collapse; /* Remove espaçamentos entre bordas */
+    width: 100%; /* Ocupa toda a largura da div */
+    font-size: 1rem;
+}
+
+/* Estilizar as células da tabela */
+th, td{
+    text-align: left; /* Texto alinhado à esquerda */
+    padding: 12px;  /* Espaçamento interno */
+    border-bottom: 1px solid #ddd; /* Linha divisória suave */
+}
+
+th {
+    background-color: #333;
+    color: white;
+}
+
+tr:hover{
+    background-color: #ddd;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizar Compras</title>
+    <link href="css/estiloNavBar.css" rel="stylesheet">
+    <link href="css/estiloAlerta.css" rel="stylesheet">
+    <link href="css/estiloTabela.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Div para o cabeçalho, que abrigará o logotipo e slogan do protótipo -->
+    <div class="divHeader">
+        <a href="index.html" title="Clique no logo para retornar à Página Inicial">
+            <img src="img/generico_logo.png" style="width: 150px;">
+        </a>
+        <h2>Protótipo do Sistema Genérico de Vendas</h2>
+    </div>
+
+    <!-- Barra de Navegação do Protótipo (NavBar) -->
+    <ul>
+        <li><a href="index.html" title="Retornar à Página Inicial">Página Inicial</a></li>
+        <li><a href="formProduto.html" title="Cadastrar um Produto">Cadastrar Produto</a></li>
+        <li><a href="visualizarCompras.html" title="Visualizar compras efetuadas" class="active">Visualizar Compras</a></li>
+        <li style="float:right; border-left: 1px solid white;"><a href="formLogin.html" title="Acessar o Sistema">Login</a></li>
+    </ul>
+
+    <!-- Div para o conteúdo, que abrigará os elementos da página do protótipo -->
+    <div class="divConteudo">
+        
+        <!-- Alerta de Informação da quantidade de Produtos Cadastrados -->
+        <div class="alerta info">
+            Você efetuou a compra de 2 produtos!
+        </div>
+
+        <!-- Tabela para exibir os produtos -->
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>FOTO</th>
+                <th>NOME</th>
+                <th>VALOR</th>
+                <th>DATA</th>
+                <th>HORA</th>
+            </tr>
+            <tr>
+                <td>001</td>
+                <td><img src='img/produtos/NS2.webp' style='width:100px'></td>
+                <td>Nintendo Switch 2</td>
+                <td>R$ 3.999,00</td>
+                <td>10/10/2025</td>
+                <td>19:40</td>
+            </tr>
+            <tr>
+                <td>002</td>
+                <td><img src='img/produtos/PS5.webp' style='width:100px'></td>
+                <td>Sony PlayStation 5</td>
+                <td>R$ 3.899,00</td>
+                <td>10/10/2025</td>
+                <td>19:45</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <!-- Div para o rodapé -->
+    <div class="divFooter">
+        <p>Interfaces desenvolvidas para as aulas de Tecnologias Web do curso de TADS do IFPR Telêmaco Borba</p>
+    </div>
+</body>
+</html>
